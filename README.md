@@ -55,7 +55,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ThePun1sh3R&theme=dark&hide_border=true" alt="streak" />
+  <img src="./profile/streak.svg" alt="streak" />
 </p>
 
 <picture>
